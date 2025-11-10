@@ -1,0 +1,39 @@
+.Home-pg-bg{
+    height:100vh;
+    justify-content: center;
+    padding:50px;
+    text-align:center;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+}
+.login-card{
+    background:linear-gradient(to bottom,#2b2c49, #303150,#b5b9ff) ;
+    border-radius:10px;
+    height:100%;
+    width:60%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    
+}
+.login-details{
+    display:flex;
+    flex-direction: column;
+    justify-content: center;
+    text-align:center;
+}
+.login-heading{
+    color:#ffffff;
+    font-family:'roboto'
+}
+.login-button{
+    color:#303150;
+    font-family:'roboto';
+    background-color: #ffffff;
+    border-radius:10px;
+    border:none;
+    padding:10px;
+    width:150px;
+    align-self: center;
+}

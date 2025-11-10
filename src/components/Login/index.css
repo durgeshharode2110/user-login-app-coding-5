@@ -1,0 +1,10 @@
+.login-button{
+    color:#303150;
+    font-family:'roboto';
+    background-color: #ffffff;
+    border-radius:10px;
+    border:none;
+    padding:10px;
+    width:150px;
+    align-self: center;
+}
